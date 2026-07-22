@@ -706,4 +706,3 @@ async def solve(request: Request):
     except Exception as e:
         return {"reasoning": "Could not solve reliably: " + str(e)[:120].ljust(80),
                 "answer": 0}
-        
